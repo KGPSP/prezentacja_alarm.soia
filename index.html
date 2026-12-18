@@ -312,7 +312,7 @@ body.overview .blackout{display:none}
 .s1-store span{display:block;font-size:17px;font-weight:400;opacity:.75}
 
 /* 02 przepływ */
-.s2-card{position:absolute;top:310px;width:380px;height:290px;border-radius:24px;overflow:hidden}
+.s2-card{position:absolute;top:300px;width:380px;height:240px;border-radius:24px;overflow:hidden}
 .s2-card img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.88)}
 .s2-card.r{background:var(--red);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 40px}
 .s2-card.k{background:var(--ink);color:#fff;display:flex;align-items:center;gap:26px;padding:0 36px}
@@ -321,7 +321,7 @@ body.overview .blackout{display:none}
 .s2-card.r span,.s2-card.k span{font-size:19px;opacity:.85}
 .s2-card.k img{width:120px;height:120px;border-radius:28px;flex:none}
 .s2-card.k b{display:block;font-size:30px;font-weight:700;line-height:1.15;margin-bottom:6px}
-.s2-line{position:absolute;left:120px;width:1640px;top:628px;height:3px;background:#E2E2E2}
+.s2-line{position:absolute;left:120px;width:1640px;top:566px;height:3px;background:#E2E2E2}
 .s2-line i{position:absolute;inset:0;background:var(--red);transform-origin:left;transform:scaleX(0);transition:transform 1s var(--ease)}
 .slide.active[data-cur="1"] .s2-line i{transform:scaleX(.08)}
 .slide.active[data-cur="2"] .s2-line i{transform:scaleX(.34)}
@@ -330,11 +330,12 @@ body.overview .blackout{display:none}
 .s2-pulse{position:absolute;top:-3px;left:0;width:160px;height:9px;border-radius:9px;opacity:0;background:linear-gradient(90deg,transparent,var(--red) 40%,#fff 85%,transparent)}
 .slide.active[data-cur="5"] .s2-pulse{animation:s2p 3.2s cubic-bezier(.5,0,.5,1) .4s infinite}
 @keyframes s2p{0%{transform:translateX(-160px);opacity:0}10%,90%{opacity:1}100%{transform:translateX(1640px);opacity:0}}
-.s2-t{position:absolute;top:620px;width:380px}
+.s2-t{position:absolute;top:558px;width:380px}
+.s2-m{display:block;margin-top:12px;padding:2px 0 2px 16px;border-left:4px solid var(--red);font-style:normal;font-size:19px;line-height:1.42;font-weight:600;color:var(--ink)}
 .s2-t::before{content:"";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(227,6,19,.18)}
 .s2-t b{display:block;padding-top:38px;font-size:28px;font-weight:700}
 .s2-t span{display:block;margin-top:8px;font-size:19px;line-height:1.5;color:var(--gray)}
-.s2-note{position:absolute;left:120px;width:1640px;top:880px}
+.s2-note{position:absolute;left:120px;width:1640px;top:918px}
 
 /* 03 kafelki */
 .s3-g{position:absolute;left:120px;top:310px;width:1680px;display:grid;grid-template-columns:repeat(6,1fr);gap:28px}
@@ -455,7 +456,8 @@ body.overview .blackout{display:none}
 
 /* 11 odwołanie */
 .s11-ph{position:absolute;left:0;top:0;width:900px;height:1080px;overflow:hidden}
-.s11-ph img{width:100%;height:100%;object-fit:cover;object-position:center 55%;filter:saturate(.9)}
+.s11-ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:saturate(.95)}
+.s11-fot{position:absolute;left:120px;top:1040px;font-size:14px;color:rgba(255,255,255,.8);z-index:4}
 .s11-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,20,.82) 0%,rgba(20,20,20,.35) 38%,rgba(20,20,20,.05) 60%,rgba(20,20,20,.55) 100%)}
 .s11 .hdr{color:#fff}.s11 .hdr .lead{color:rgba(255,255,255,.85)}
 .s11 .footer span:first-child{color:#fff}
@@ -590,8 +592,8 @@ body.overview .blackout{display:none}
   <div class="s2-card" data-anim="up" data-step="4" style="left:1380px"><img src="img/hf/12-rodzina.jpg" alt="" style="object-position:40% center"></div>
   <div class="s2-line"><i></i><div class="s2-pulse"></div></div>
   <div class="s2-t" data-anim="up" data-step="1" style="left:120px"><b>Kto wprowadza alert</b><span>W całej Polsce alert wprowadza Rządowe Centrum Bezpieczeństwa.</span></div>
-  <div class="s2-t" data-anim="up" data-step="2" style="left:540px"><b>Jeden komunikat</b><span>Trafia na portal alarm.gov.pl. Jedno źródło, jeden komunikat.</span></div>
-  <div class="s2-t" data-anim="up" data-step="3" style="left:960px"><b>Aplikacja</b><span>Otrzymuje komunikat alarmowy, także gdy jest zamknięta lub telefon jest wyciszony.</span></div>
+  <div class="s2-t" data-anim="up" data-step="2" style="left:540px"><b>Jeden komunikat</b><span>Trafia na portal alarm.gov.pl. Jedno źródło, jeden komunikat.</span><em class="s2-m">Wejdź na alarm.gov.pl. Znajdziesz tam te same ostrzeżenia. Sprawdź swoją okolicę na mapie.</em></div>
+  <div class="s2-t" data-anim="up" data-step="3" style="left:960px"><b>Aplikacja</b><span>Otrzymuje komunikat alarmowy, także gdy jest zamknięta lub telefon jest wyciszony.</span><em class="s2-m">Korzystasz z niej bez konta i bez reklam. Nawet bez internetu otworzysz mapę, poradnik bezpieczeństwa i historię z ostatnich 48 godzin.</em></div>
   <div class="s2-t" data-anim="up" data-step="4" style="left:1380px"><b>Użytkownik</b><span>Telefon daje znać o alertach według poziomu zagrożenia w kraju.</span></div>
   <div class="alert-note s2-note" data-anim="up" data-step="5">Aplikacja odbiera ostrzeżenia. Nie tworzy ich i nie publikuje. Uzupełnia syreny, SMS-y ALERT RCB, radio i telewizję.</div>
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Jak to działa</span></div>
@@ -774,7 +776,8 @@ body.overview .blackout{display:none}
 </section>
 <!-- ================= SLAJD 13 — Gdy zagrożenie minie ================= -->
 <section class="slide s11" data-title="Gdy zagrożenie minie">
-  <div class="s11-ph" data-anim="fade" style="--d:.1s"><img class="kenburns" src="img/hf/14b-powrot-do-domu.jpg" alt=""></div>
+  <div class="s11-ph" data-anim="fade" style="--d:.1s"><img class="kenburns" src="img/foto/psp-bazoly-2026-pompa.jpg" alt="Strażacy PSP w czerwonych hełmach przy pompie dużej wydajności"></div>
+  <div class="s11-fot">fot. Państwowa Straż Pożarna · ćwiczenia „Bazoły 2026” · gov.pl/web/kgpsp</div>
   <div class="hdr" style="width:700px"><div class="kicker ds" data-anim="up">Odwołanie</div><h2 class="h2" data-anim="up" style="margin-top:14px;--d:.12s">Gdy zagrożenie<br>minie</h2><p class="lead" data-anim="up" style="margin-top:6px;--d:.22s">odwołanie i historia 48 godzin</p></div>
   <div class="at " data-anim="up" data-step="1" style="left:1000px;top:290px;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/94-po-odwolaniu.jpg" alt="Karta Brak ostrzeżeń po odwołaniu" loading="eager"></div></div></div>
   <div class="at " data-anim="up" data-step="2" style="left:1262px;top:290px;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/96-odwolane-p1.jpg" alt="Odwołany alarm z treścią archiwalną (przykład)" loading="eager"></div></div></div>
@@ -783,7 +786,7 @@ body.overview .blackout{display:none}
   <div class="cap" data-anim="up" data-step="2" style="left:1237px;top:800px;width:276px"><b>Odwołane</b>treść archiwalna</div>
   <div class="cap" data-anim="up" data-step="3" style="left:1499px;top:800px;width:276px"><b>Historia</b>ostatnie 48 godzin</div>
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Odwołanie</span></div>
-  <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA · zdjęcia scen: ilustracje AI</span><span class="pageno"></span></div>
+  <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA</span><span class="pageno"></span></div>
 </section>
 <!-- ================= SLAJD 14 — Wiedza na czas kryzysu ================= -->
 <section class="slide" data-title="Wiedza na czas kryzysu">
