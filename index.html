@@ -414,8 +414,8 @@ body.overview .blackout{display:none}
 .s10-l{position:absolute;left:120px;top:380px;width:780px;z-index:3}
 .s15-sym{display:flex;gap:30px;margin-top:12px}
 .s10r-l{width:740px}
-.s10r-hl{position:absolute;left:3.5%;top:70.0%;width:93%;height:4.9%;border:3px solid #fff;border-radius:10px;box-shadow:0 0 0 4px rgba(255,255,255,.35),0 0 22px rgba(255,255,255,.75);z-index:2}
-.s10r-tap{position:absolute;left:50%;top:72.45%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:rgba(255,255,255,.85);z-index:3;animation:s10tap 1.6s ease-out infinite}
+.s10r-hl{position:absolute;left:3.5%;top:54.0%;width:93%;height:4.9%;border:3px solid #fff;border-radius:10px;box-shadow:0 0 0 4px rgba(255,255,255,.35),0 0 22px rgba(255,255,255,.75);z-index:2}
+.s10r-tap{position:absolute;left:50%;top:56.45%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:rgba(255,255,255,.85);z-index:3;animation:s10tap 1.6s ease-out infinite}
 .s10r-b{position:absolute;left:1250px;top:300px;width:540px;background:#F4F4F4;border-radius:26px;padding:30px 36px 26px;z-index:3}
 .s10r-b::before{content:"";position:absolute;left:-22px;top:150px;border:22px solid transparent;border-left:0;border-right-color:#F4F4F4}
 .s10r-h{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:20px}
@@ -438,8 +438,8 @@ body.overview .blackout{display:none}
 .s10-l li .nr{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font-size:20px;font-weight:700;margin-right:14px;vertical-align:middle}
 .s10-n{position:absolute;left:120px;top:780px;width:780px}
 .s10-ar{position:absolute;width:40px;height:44px;fill:none;stroke:var(--red);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;z-index:3}
-.s10-hl{position:absolute;left:3%;top:72.4%;width:94%;height:5.6%;border:3px solid #fff;border-radius:10px;box-shadow:0 0 0 4px rgba(255,255,255,.35),0 0 22px rgba(255,255,255,.75);z-index:2}
-.s10-tap{position:absolute;left:50%;top:75.2%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:rgba(255,255,255,.85);z-index:3;animation:s10tap 1.6s ease-out infinite}
+.s10-hl{position:absolute;left:3%;top:72.6%;width:94%;height:5.7%;border:3px solid #fff;border-radius:10px;box-shadow:0 0 0 4px rgba(255,255,255,.35),0 0 22px rgba(255,255,255,.75);z-index:2}
+.s10-tap{position:absolute;left:50%;top:75.45%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:rgba(255,255,255,.85);z-index:3;animation:s10tap 1.6s ease-out infinite}
 @keyframes s10tap{0%{transform:scale(.6);opacity:.95;box-shadow:0 0 0 0 rgba(255,255,255,.7)}60%{transform:scale(1);opacity:.9;box-shadow:0 0 0 18px rgba(255,255,255,0)}100%{transform:scale(.6);opacity:.95;box-shadow:0 0 0 0 rgba(255,255,255,0)}}
 .s8-l li .nr{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font-size:20px;font-weight:700;margin-right:14px;vertical-align:middle}
 .s8-l li::before{display:none}
@@ -586,10 +586,10 @@ body.overview .blackout{display:none}
 .s4n-k b{font-size:46px;font-weight:800;color:var(--red);line-height:1;font-variant-numeric:tabular-nums}
 .s4n-k span{font-size:14.5px;line-height:1.3;color:#BDBDBD;white-space:nowrap}
 .s4n-sys{position:absolute;left:1290px;top:356px;width:510px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.s4n-s{height:150px;padding:18px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);display:flex;flex-direction:column}
-.s4n-s .ic{width:32px;height:32px;fill:none;stroke:var(--red);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.s4n-s{min-height:150px;padding:18px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);display:flex;flex-direction:column}
+.s4n-s .ic{flex:none;width:32px;height:32px;fill:none;stroke:var(--red);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .s4n-s b{margin-top:auto;font-size:23px;font-weight:700}
-.s4n-s span{margin-top:4px;font-size:15.5px;color:#A3A3A3}
+.s4n-s span{margin-top:4px;font-size:15.5px;line-height:1.3;color:#A3A3A3}
 .s4n-s.on{background:var(--red);border-color:var(--red);box-shadow:0 0 40px rgba(227,6,19,.35)}.s4n-s.on .ic{stroke:#fff}.s4n-s.on span{color:rgba(255,255,255,.85)}
 .s16-c{position:absolute;width:590px;z-index:4;display:flex;gap:20px;padding:26px 28px;border-radius:20px;background:#fff;color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.45);border-left:8px solid var(--red)}
 .s16-c i{flex:none;width:58px;height:58px;border-radius:16px;background:var(--red);display:grid;place-items:center}
@@ -648,6 +648,47 @@ body.overview .s1-radar{opacity:.8;animation:none}
 @keyframes spkA{0%,100%{opacity:.25}50%{opacity:1}}
 .slide.tts-on .s10r-b{box-shadow:0 0 0 3px rgba(227,6,19,.14),0 18px 40px rgba(227,6,19,.12);transition:box-shadow .4s}
 @media (prefers-reduced-motion:reduce){.h2.kt .kw>span{transform:none!important;transition:none!important}.s1-radar,.qrs b,.s3v-ln u,.s10r-h svg path{animation:none!important}}
+/* slajd 19: plan na 2027 (polecenie MK 19.12) - ciemna wersja jak slajd 4, oś czasu i finansowanie */
+.slide.p27p{background:#0E0E0F;color:#fff}
+.p27p::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 62% 46%,rgba(227,6,19,.18),transparent 38%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;pointer-events:none}
+.p27p .hdr .h2{color:#fff}.p27p .hdr .lead{color:#A3A3A3}
+.p27p .footer{color:rgba(255,255,255,.5)}
+.p27-yr{position:absolute;right:96px;top:62px;font-size:250px;line-height:1;font-weight:800;letter-spacing:-8px;color:transparent;-webkit-text-stroke:2px rgba(227,6,19,.30);pointer-events:none}
+.p27-tl{position:absolute;inset:0;width:1920px;height:1080px;overflow:visible;pointer-events:none}
+.p27-tl .base{fill:none;stroke:rgba(255,255,255,.14);stroke-width:2}
+.p27-tl .ln{fill:none;stroke:var(--red);stroke-width:4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 6px rgba(227,6,19,.8))}
+.slide.active .p27-tl .shown .ln{animation:p27Ln 1s var(--ease) forwards}
+@keyframes p27Ln{to{stroke-dashoffset:0}}
+.p27-tl .pl{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-dasharray:3 97;stroke-dashoffset:100;opacity:0}
+.slide.active .p27-tl .shown .pl{animation:p27Pl 2.4s linear 1s infinite}
+@keyframes p27Pl{0%{stroke-dashoffset:100;opacity:0}10%{opacity:.95}85%{opacity:.95}100%{stroke-dashoffset:0;opacity:0}}
+.p27-tl .dal{fill:none;stroke:rgba(227,6,19,.7);stroke-width:3;stroke-dasharray:4 10}
+.p27-tl .nd .dot{fill:#0E0E0F;stroke:var(--red);stroke-width:4}
+.slide.active .p27-tl .nd.shown .dot{animation:p27Nd .5s var(--ease) .8s forwards}
+@keyframes p27Nd{to{fill:var(--red)}}
+.p27-tl .nd .ring{fill:none;stroke:var(--red);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
+.slide.active .p27-tl .nd.shown .ring{animation:p27Ring 2.4s ease-out 1s infinite}
+@keyframes p27Ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(3);opacity:0}}
+.p27-tl .st .dot{fill:#fff;stroke:#fff;stroke-width:4}
+.p27-dt{position:absolute;top:398px;width:400px;text-align:center;font-size:17px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--red)}
+.p27-dt.st{color:#8A8A8E}
+.p27-c{position:absolute;top:520px;width:400px;height:240px;padding:24px 26px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10)}
+.p27-c::before{content:'';position:absolute;left:199px;top:-42px;width:2px;height:42px;background:linear-gradient(rgba(227,6,19,0),rgba(227,6,19,.9))}
+.p27-c.st::before{background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.6))}
+.p27-c:not(.st){border-color:rgba(227,6,19,.55);box-shadow:0 0 36px rgba(227,6,19,.16)}
+.p27-c i{display:grid;place-items:center;width:58px;height:58px;border-radius:15px;background:rgba(227,6,19,.14);border:1px solid rgba(227,6,19,.5)}
+.p27-c i .ic{width:31px;height:31px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.p27-c.st i{background:none;border:0}.p27-c.st i img{width:58px;height:58px;border-radius:14px}
+.p27-c b{display:block;margin-top:18px;font-size:27px;line-height:1.15;font-weight:700}
+.p27-c span{display:block;margin-top:6px;font-size:18px;line-height:1.35;color:#A3A3A3}
+.p27-fl{position:absolute;left:120px;top:790px;font-size:15px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--red)}
+.p27-f{position:absolute;top:822px;width:400px;height:112px;display:flex;align-items:center;gap:18px;padding:0 22px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10)}
+.p27-f i{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.p27-f i .ic{width:32px;height:32px;fill:none;stroke:var(--red);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.p27-f i.w{width:96px;background:#fff;border-color:#fff}.p27-f i.w img{height:54px}
+.p27-f i svg.eu{width:52px;height:52px}
+.p27-f b{display:block;font-size:21px;line-height:1.2;font-weight:700}
+.p27-f span{display:block;margin-top:3px;font-size:16px;line-height:1.3;color:#A3A3A3}
 /* slajd 4: ekosystem ochrony ludności, systemy SOiA (polecenie MK 19.12) */
 .s4e-h{position:absolute;top:290px;font-size:15px;line-height:1.3;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#5A5A5A;text-align:center}
 .s4e-h.r{top:310px;text-align:left;color:var(--red)}
@@ -813,17 +854,17 @@ body.overview .kicker.ds::before{transform:none}
     <p class="lead" data-anim="blur" style="margin-top:26px;font-size:28px;--d:1.45s">Bezpłatna aplikacja Komendy Głównej PSP</p>
     <div class="s1-store" data-anim="up" style="--d:1.7s"><img src="img/ikona-256.png" alt="Ikona aplikacji ALARM.SOIA"><div>iPhone i Android<span>App Store · Google Play</span></div></div>
   </div>
-  <div class="at " data-anim="left" style="left:1105px;top:300px;--d:0.75s;z-index:2;"><div class="tel " style="--w:236px;transform:rotate(-9deg);"><div class="scr"><img src="img/app/93-blokada-cztery-v2.jpg" alt="Ekran blokady z czterema powiadomieniami (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="left" style="left:1105px;top:300px;--d:0.75s;z-index:2;"><div class="tel " style="--w:236px;transform:rotate(-9deg);"><div class="scr"><img src="img/app/93-blokada-cztery-v3.jpg" alt="Ekran blokady z czterema powiadomieniami (przykład)" loading="eager"></div></div></div>
   <div class="at " data-anim="right" style="left:1590px;top:300px;--d:0.75s;z-index:2;"><div class="tel " style="--w:236px;transform:rotate(9deg);"><div class="scr"><img src="img/app/89-mapa-4-ostrzezenia-woj.jpg" alt="Mapa Polski: województwa z ostrzeżeniami w barwach poziomów P1-P4 (przykład, fotomontaż)" loading="eager"></div></div></div>
-  <div class="at " data-anim="zoom" style="left:1330px;top:200px;--d:0.45s;z-index:3;"><div class="tel " style="--w:270px;"><div class="scr"><img src="img/app/85-wszystkie-obszary-v2.jpg" alt="Lista ostrzeżeń, na górze alarm P1 (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="zoom" style="left:1330px;top:200px;--d:0.45s;z-index:3;"><div class="tel " style="--w:270px;"><div class="scr"><img src="img/app/85-wszystkie-obszary-v3.jpg" alt="Lista ostrzeżeń, na górze alarm P1 (przykład)" loading="eager"></div></div></div>
   <div class="logos" data-anim="up" style="top:892px;--d:1.9s" aria-label="Logotypy partnerów"><img src="img/partnerzy/mswia.svg" alt="Ministerstwo Spraw Wewnętrznych i Administracji"><img src="img/partnerzy/psp.svg" alt="Państwowa Straż Pożarna" class="lg-s"><img src="img/partnerzy/system-alarmowania.svg" alt="System Alarmowania"><img src="img/partnerzy/ue.svg" alt="Sfinansowane przez Unię Europejską - NextGenerationEU"><img src="img/partnerzy/kpo.svg" alt="Krajowy Plan Odbudowy"><img src="img/partnerzy/cope.svg" alt="Centrum Obsługi Projektów Europejskich MSWiA"><img src="img/partnerzy/norway-grants.svg" alt="Norway Grants - Fundusze Norweskie" class="lg-s"><img src="img/partnerzy/rcb-mono.png" alt="Rządowe Centrum Bezpieczeństwa" class="lg-r"><img src="img/partnerzy/ippt-pan-mono.svg" alt="Instytut Podstawowych Problemów Techniki PAN"></div>
   <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA · zdjęcia scen: ilustracje AI</span><span class="pageno"></span></div>
   <div class="blackout"></div>
 </section>
 <!-- ================= FILM-INTRO (w przeglądarce #2, wstawiony 19.12; w TRESC.md brak tej pozycji, dalsze numery TRESC są o 1 mniejsze) =================
-     video/intro-alarm-soia-v02.mp4 (poprawki zamawiającego 19.12: woj. mazowieckie, szablon SECURITY-AIR, stolik nocny): 38,3 s, 1280×720, dźwięk; źródło i budowa: ../INTRO-FILM/film-v01/FILM.md -->
+     video/intro-alarm-soia-v03.mp4 (19.12 wieczorem, polecenie MK: komunikat SPO-13 GROM/FALA; wcześniej v02 - poprawki zamawiającego 19.12: woj. mazowieckie, szablon SECURITY-AIR, stolik nocny): 38,3 s, 1280×720, dźwięk; źródło i budowa: ../INTRO-FILM/film-v01/FILM.md -->
 <section class="slide dark sfilm" data-title="Film: droga alarmu P1">
-  <video src="video/intro-alarm-soia-v02.mp4" poster="video/intro-v02-pierwsza-klatka.jpg" preload="auto" playsinline disablepictureinpicture disableremoteplayback aria-label="Film: dyżurny publikuje alarm P1, sygnał dociera do telefonu i budzi mieszkankę (ilustracje AI, przykład)"></video>
+  <video src="video/intro-alarm-soia-v03.mp4" poster="video/intro-v03-pierwsza-klatka.jpg" preload="auto" playsinline disablepictureinpicture disableremoteplayback aria-label="Film: dyżurny publikuje alarm P1, sygnał dociera do telefonu i budzi mieszkankę (ilustracje AI, przykład)"></video>
   <div class="koniec" aria-hidden="true"><i></i></div>
   <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA · zdjęcia scen: ilustracje AI</span></div>
 </section>
@@ -944,7 +985,7 @@ body.overview .kicker.ds::before{transform:none}
   <div class="s6-base" data-anim="wipe" style="--d:.3s"></div>
   <div class="s6-br" data-anim="up" data-step="3" style="left:120px;width:955px"><i></i><span><svg class="ic"><use href="#i-bell-off"/></svg>P2–P4: można wyciszyć</span></div>
   <div class="s6-br on" data-anim="up" data-step="4" style="left:1095px;width:305px"><i></i><span><svg class="ic"><use href="#i-bell"/></svg>P1: zawsze włączony</span></div>
-  <div class="at " data-anim="right" style="left:1530px;top:380px;--d:0.5s;"><div class="tel " style="--w:214px;"><div class="scr"><img src="img/app/86-wszystkie-lista-v2.jpg" alt="Lista ostrzeżeń ułożona od P1 do P4 (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="right" style="left:1530px;top:380px;--d:0.5s;"><div class="tel " style="--w:214px;"><div class="scr"><img src="img/app/86-wszystkie-lista-v3.jpg" alt="Lista ostrzeżeń ułożona od P1 do P4 (przykład)" loading="eager"></div></div></div>
   <div class="cap" data-anim="fade" style="left:1490px;top:900px;width:315px;--d:.7s"><b>Lista w aplikacji</b>od najpilniejszego</div>
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Skala P1–P4</span></div>
   <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA</span><span class="pageno"></span></div>
@@ -956,7 +997,7 @@ body.overview .kicker.ds::before{transform:none}
   <div class="s7-p p4" data-anim="up" data-step="1" style="left:120px"><img src="img/hf/03-p4-syrena-dach.jpg" alt=""><div class="s7-lb"><i style="background:#D9D9D9;color:#141414">P4 · Informacja</i><span>Kraków · sprawdzenie syren</span></div><div class="at " style="left:97px;top:190px;"><div class="tel " style="--w:190px;"><div class="scr"><img src="img/app/71-p4-alarm.jpg" alt="P4: sprawdzenie syren w Krakowie (przykład)" loading="eager"></div></div></div></div>
   <div class="s7-p p3" data-anim="up" data-step="2" style="left:545px"><img src="img/hf/04-p3-wiatr.jpg" alt=""><div class="s7-lb"><i style="background:#5A5A5A">P3 · Ostrzeżenie</i><span>powiat pabianicki · silny wiatr</span></div><div class="at " style="left:97px;top:160px;"><div class="tel " style="--w:190px;"><div class="scr"><img src="img/app/73-p3-alarm.jpg" alt="P3: silny wiatr w powiecie pabianickim (przykład)" loading="eager"></div></div></div></div>
   <div class="s7-p p2" data-anim="up" data-step="3" style="left:970px"><img src="img/hf/05-p2-powodz.jpg" alt=""><div class="s7-lb"><i style="background:#8B0A10">P2 · Pilne ostrzeżenie</i><span>powiat kłodzki · powódź</span></div><div class="at " style="left:97px;top:130px;"><div class="tel " style="--w:190px;"><div class="scr"><img src="img/app/75-p2-alarm.jpg" alt="P2: powódź w powiecie kłodzkim (przykład)" loading="eager"></div></div></div></div>
-  <div class="s7-p p1" data-anim="up" data-step="4" style="left:1395px"><img src="img/hf/06-p1-schron.jpg" alt=""><div class="s7-lb"><i style="background:#E30613">P1 · Alarm</i><span>woj. mazowieckie · zagrożenie z powietrza</span></div><div class="at " style="left:97px;top:128px;"><div class="tel " style="--w:190px;"><div class="scr"><img src="img/app/83-p1-alarm-v2.jpg" alt="P1: zagrożenie z powietrza w województwie mazowieckim (przykład)" loading="eager"></div></div></div></div>
+  <div class="s7-p p1" data-anim="up" data-step="4" style="left:1395px"><img src="img/hf/06-p1-schron.jpg" alt=""><div class="s7-lb"><i style="background:#E30613">P1 · Alarm</i><span>woj. mazowieckie · zagrożenie z powietrza</span></div><div class="at " style="left:97px;top:128px;"><div class="tel " style="--w:190px;"><div class="scr"><img src="img/app/83-p1-alarm-v3.jpg" alt="P1: zagrożenie z powietrza w województwie mazowieckim (przykład)" loading="eager"></div></div></div></div>
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Skala P1–P4</span></div>
   <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA · zdjęcia scen: ilustracje AI</span><span class="pageno"></span></div>
 </section>
@@ -975,8 +1016,8 @@ body.overview .kicker.ds::before{transform:none}
   <div class="s8-n" data-anim="up" data-step="3"><b>Android:</b> alarm zabrzmi także w trybie cichym. <b>iPhone:</b> potrzebna zgoda na alerty krytyczne.</div>
   <div class="s8-snd" aria-hidden="true"><i></i>syrena · 5 s</div>
   <div data-anim="fade" data-step="2"><div class="waves in" style="left:1378px;top:560px"><i></i><i></i><i></i><i></i></div></div>
-  <div class="at " data-anim="phone" data-step="1" style="left:1000px;top:330px;z-index:2;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/90-push-baner-p1-v2.jpg" alt="Baner Pilne: zagrożenie z powietrza, województwo mazowieckie (przykład)" loading="eager"></div></div></div>
-  <div class="at " data-anim="phone" data-step="2" style="left:1265px;top:300px;z-index:3;"><div class="s8-vib"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/81-p1-trwa-alarm-v2.jpg" alt="Ekran TRWA ALARM z przyciskiem Zatrzymaj sygnał (przykład)" loading="eager"></div></div></div></div>
+  <div class="at " data-anim="phone" data-step="1" style="left:1000px;top:330px;z-index:2;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/90-push-baner-p1-v3.jpg" alt="Baner Pilne: zagrożenie z powietrza, województwo mazowieckie (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="phone" data-step="2" style="left:1265px;top:300px;z-index:3;"><div class="s8-vib"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/81-p1-trwa-alarm-v3.jpg" alt="Ekran TRWA ALARM z przyciskiem Zatrzymaj sygnał (przykład)" loading="eager"></div></div></div></div>
   <div class="at " data-anim="phone" data-step="3" style="left:1530px;top:330px;z-index:2;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/80-p1-zgoda-latarka.jpg" alt="Prośba o dostęp do aparatu wyłącznie do migania latarką (przykład)" loading="eager"></div></div></div>
   <div class="cap" data-anim="up" data-step="1" style="left:970px;top:836px;width:286px"><b><span class="nr">1</span>Powiadomienie</b>gdy aplikacja jest zamknięta</div>
   <div class="cap" data-anim="up" data-step="2" style="left:1235px;top:806px;width:286px"><b><span class="nr">2</span>Alarm</b>syrena, wibracja, latarka</div>
@@ -988,21 +1029,23 @@ body.overview .kicker.ds::before{transform:none}
 <section class="slide" data-title="Jasno, co robić">
   <div class="extag" data-anim="fade" style="--d:.1s">Przykład <i>/</i> to nie jest bieżący alarm</div>
   <div class="hdr" style="width:700px"><div class="kicker ds" data-anim="up">Ekran alarmu</div><h2 class="h2 kt" style="margin-top:14px;--d:.12s"><span class="kw"><span style="--i:0">Jasno,</span></span> <span class="kw"><span style="--i:1">co</span></span> <span class="kw"><span style="--i:2">robić</span></span></h2><p class="lead" data-anim="up" style="margin-top:6px;--d:.22s">od zalecenia do nadawcy</p></div>
-  <div class="at" data-anim="up" style="left:120px;top:290px;--d:.3s"><div class="tel" style="--w:278px"><div class="scr"><img src="img/app/83-p1-alarm-v2.jpg" alt="Ekran alarmu P1, górna część (przykład)">
-    <div class="hl w" data-anim="zoom" data-step="1" style="left:2%;top:13.4%;width:96%;height:11%"><b>1</b></div>
-    <div class="hl w" data-anim="zoom" data-step="2" style="left:2%;top:24.6%;width:96%;height:44.6%"><b>2</b></div>
+  <div class="at" data-anim="up" style="left:120px;top:290px;--d:.3s"><div class="tel" style="--w:278px"><div class="scr"><img src="img/app/83-p1-alarm-v3.jpg" alt="Ekran alarmu P1, górna część (przykład)">
+    <div class="hl w" data-anim="zoom" data-step="1" style="left:2%;top:13.7%;width:96%;height:11.1%"><b>1</b></div>
+    <div class="hl w" data-anim="zoom" data-step="2" style="left:2%;top:25.1%;width:96%;height:27.8%"><b>2</b></div>
   </div></div></div>
-  <div class="at" data-anim="up" style="left:450px;top:290px;--d:.45s"><div class="tel" style="--w:278px"><div class="scr"><img src="img/app/84-p1-alarm-dol-v2.jpg" alt="Ekran alarmu P1, dolna część (przykład)">
-    <div class="hl w" data-anim="zoom" data-step="3" style="left:2%;top:53.2%;width:96%;height:6.2%"><b>3</b></div>
-    <div class="hl w" data-anim="zoom" data-step="4" style="left:2%;top:72.2%;width:96%;height:6.4%"><b>4</b></div>
-    <div class="hl w" data-anim="zoom" data-step="5" style="left:2%;top:83.3%;width:96%;height:7%"><b>5</b></div>
+  <div class="at" data-anim="up" style="left:450px;top:290px;--d:.45s"><div class="tel" style="--w:278px"><div class="scr"><img src="img/app/84-p1-alarm-dol-v3.jpg" alt="Ekran alarmu P1, dolna część (przykład)">
+    <div class="hl w" data-anim="zoom" data-step="3" style="left:2%;top:21.8%;width:96%;height:5.6%"><b>3</b></div>
+    <div class="hl w" data-anim="zoom" data-step="4" style="left:2%;top:28.2%;width:96%;height:43.5%"><b>4</b></div>
+    <div class="hl w" data-anim="zoom" data-step="5" style="left:2%;top:72.6%;width:96%;height:5.8%"><b>5</b></div>
+    <div class="hl w" data-anim="zoom" data-step="6" style="left:2%;top:83.3%;width:96%;height:7%"><b>6</b></div>
   </div></div></div>
   <div class="s9-lg">
     <div data-anim="up" data-step="1"><b>1</b><div>Obszar i rodzaj zagrożenia<span>poziom, godzina ogłoszenia, czas obowiązywania</span></div></div>
-    <div data-anim="up" data-step="2"><b>2</b><div>Zalecenie największą czcionką<span>co zrobić teraz</span></div></div>
+    <div data-anim="up" data-step="2"><b>2</b><div>Komunikat największą czcionką<span>co zrobić teraz</span></div></div>
     <div data-anim="up" data-step="3"><b>3</b><div>Przeczytaj<span>komunikat odczytany na głos</span></div></div>
-    <div data-anim="up" data-step="4"><b>4</b><div>Znajdź punkt schronienia<span>otwiera aplikację „Gdzie się ukryć PL”</span></div></div>
-    <div data-anim="up" data-step="5"><b>5</b><div>Nadawca<span>na dole ekranu widać, kto wysłał ostrzeżenie</span></div></div>
+    <div data-anim="up" data-step="4"><b>4</b><div>Rekomendacje<span>w budynku i na zewnątrz</span></div></div>
+    <div data-anim="up" data-step="5"><b>5</b><div>Znajdź punkt schronienia<span>otwiera aplikację „Gdzie się ukryć PL”</span></div></div>
+    <div data-anim="up" data-step="6"><b>6</b><div>Nadawca<span>na dole ekranu widać, kto wysłał ostrzeżenie</span></div></div>
   </div>
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Alarm P1</span></div>
   <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA</span><span class="pageno"></span></div>
@@ -1015,16 +1058,17 @@ body.overview .kicker.ds::before{transform:none}
     <li data-anim="up" data-step="2"><span class="nr">2</span><b>Na głos</b>: telefon czyta komunikat</li>
     <li data-anim="up" data-step="3"><span class="nr">3</span><b>Pomaga</b>, gdy trudno czytać z ekranu</li>
   </ul>
-  <div class="at " data-anim="phone" data-step="1" style="left:930px;top:290px;z-index:2;"><div class="tel " style="--w:250px;"><div class="scr"><img src="img/app/83-p1-alarm-v2.jpg" alt="Ekran alarmu P1 z przyciskiem Przeczytaj (przykład)" loading="eager"><i class="s10r-hl"></i><i class="s10r-tap"></i></div></div></div>
+  <div class="at " data-anim="phone" data-step="1" style="left:930px;top:290px;z-index:2;"><div class="tel " style="--w:250px;"><div class="scr"><img src="img/app/83-p1-alarm-v3.jpg" alt="Ekran alarmu P1 z przyciskiem Przeczytaj (przykład)" loading="eager"><i class="s10r-hl"></i><i class="s10r-tap"></i></div></div></div>
   <div class="cap" data-anim="up" data-step="1" style="left:895px;top:894px;width:320px"><b><span class="nr">1</span>Przeczytaj</b>pod treścią komunikatu</div>
   <div class="s10r-b" data-anim="up" data-step="2">
     <div class="s10r-h"><span class="nr">2</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="a1" d="M15.5 9a4 4 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="a2" d="M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Czyta na głos</span><span class="s10r-eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
     <div class="s10r-t">
-      <p>Zagrożenie z powietrza. Województwo mazowieckie.</p>
-      <p>Natychmiast udaj się do najbliższego schronienia lub pomieszczenia bez okien, najlepiej poniżej poziomu terenu.</p>
-      <p>Trzymaj się z dala od okien.</p>
-      <p>Nie fotografuj i nie publikuj położenia wojsk ani obrony powietrznej.</p>
-      <p>Czekaj na komunikat o odwołaniu alarmu.</p>
+      <p>Województwo mazowieckie.</p>
+      <p data-say="Uwaga! Uwaga! Uwaga! Zagrożenie atakiem z powietrza.">UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza.</p>
+      <p>Znajdź bezpieczne miejsce. Stosuj się do poleceń służb.</p>
+      <p>Oczekuj dalszych komunikatów.</p>
+      <p>Jesteś w budynku: jeżeli jest punkt schronienia, idź tam.</p>
+      <p>Jesteś na zewnątrz: idź do najbliższego punktu schronienia.</p>
     </div>
     <div class="s10r-f">przykład P1 · głos: syntezator mowy</div>
   </div>
@@ -1040,7 +1084,7 @@ body.overview .kicker.ds::before{transform:none}
     <li data-anim="up" data-step="3"><span class="nr">3</span><b>Najbliższe</b>: odległość, czas dojścia i „Prowadź”</li>
   </ul>
   <div class="alert-note s10-n" data-anim="up" data-step="3">Nie każdy punkt chroni przed każdym zagrożeniem. Najpierw zalecenia służb.</div>
-  <div class="at " data-anim="phone" data-step="1" style="left:960px;top:300px;z-index:2;"><div class="tel " style="--w:220px;"><div class="scr"><img src="img/app/84-p1-alarm-dol-v2.jpg" alt="Ekran alarmu P1 z przyciskiem Znajdź punkt schronienia (przykład)" loading="eager"><i class="s10-hl"></i><i class="s10-tap"></i></div></div></div>
+  <div class="at " data-anim="phone" data-step="1" style="left:960px;top:300px;z-index:2;"><div class="tel " style="--w:220px;"><div class="scr"><img src="img/app/84-p1-alarm-dol-v3.jpg" alt="Ekran alarmu P1 z przyciskiem Znajdź punkt schronienia (przykład)" loading="eager"><i class="s10-hl"></i><i class="s10-tap"></i></div></div></div>
   <svg class="s10-ar" data-anim="fade" data-step="2" style="left:1186px;top:538px" viewBox="0 0 40 44" aria-hidden="true"><path d="M4 22h28M22 10l12 12-12 12"/></svg>
   <div class="at " data-anim="phone" data-step="2" style="left:1230px;top:300px;z-index:2;"><div class="tel " style="--w:220px;"><div class="scr"><img src="img/app/g1-gdzie-ukryc-mapa.jpg" alt="Gdzie się ukryć PL: mapa z najbliższym punktem schronienia" loading="eager"></div></div></div>
   <svg class="s10-ar" data-anim="fade" data-step="3" style="left:1456px;top:538px" viewBox="0 0 40 44" aria-hidden="true"><path d="M4 22h28M22 10l12 12-12 12"/></svg>
@@ -1055,8 +1099,8 @@ body.overview .kicker.ds::before{transform:none}
 <section class="slide gray" data-title="Kilka ostrzeżeń naraz">
   <div class="extag" data-anim="fade" style="--d:.1s">Przykład <i>/</i> to nie jest bieżący alarm</div>
   <div class="hdr" style="width:1600px"><div class="kicker ds" data-anim="up">Porządek ostrzeżeń</div><h2 class="h2 kt" style="margin-top:14px;--d:.12s"><span class="kw"><span style="--i:0">Kilka</span></span> <span class="kw"><span style="--i:1">ostrzeżeń</span></span> <span class="kw"><span style="--i:2">naraz</span></span></h2><p class="lead" data-anim="up" style="margin-top:6px;--d:.22s">najpilniejsze zawsze na górze</p></div>
-  <div class="at " data-anim="phone" data-step="1" style="left:434px;top:305px;z-index:2;"><div class="tel " style="--w:232px;transform:rotate(-5deg);"><div class="scr"><img src="img/app/93-blokada-cztery-v2.jpg" alt="Ekran blokady: cztery powiadomienia, P1 i P2 jako Pilne (przykład)" loading="eager"></div></div></div>
-  <div class="at " data-anim="phone" data-step="2" style="left:834px;top:280px;z-index:3;"><div class="tel " style="--w:232px;"><div class="scr"><img src="img/app/85-wszystkie-obszary-v2.jpg" alt="Lista ostrzeżeń, karta w barwie najwyższego poziomu (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="phone" data-step="1" style="left:434px;top:305px;z-index:2;"><div class="tel " style="--w:232px;transform:rotate(-5deg);"><div class="scr"><img src="img/app/93-blokada-cztery-v3.jpg" alt="Ekran blokady: cztery powiadomienia, P1 i P2 jako Pilne (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="phone" data-step="2" style="left:834px;top:280px;z-index:3;"><div class="tel " style="--w:232px;"><div class="scr"><img src="img/app/85-wszystkie-obszary-v3.jpg" alt="Lista ostrzeżeń, karta w barwie najwyższego poziomu (przykład)" loading="eager"></div></div></div>
   <div class="at " data-anim="phone" data-step="3" style="left:1234px;top:305px;z-index:2;"><div class="tel " style="--w:232px;transform:rotate(5deg);"><div class="scr"><img src="img/app/89-mapa-4-ostrzezenia-woj.jpg" alt="Mapa: województwa w barwach poziomów P1-P4 (przykład, fotomontaż)" loading="eager"></div></div></div>
   <div class="cap" data-anim="up" data-step="1" style="left:370px;top:880px;width:380px"><b>Ekran blokady</b>P1 i P2 jako „Pilne”</div>
   <div class="cap" data-anim="up" data-step="2" style="left:770px;top:855px;width:380px"><b>Lista</b>karta w barwie najwyższego poziomu</div>
@@ -1070,8 +1114,8 @@ body.overview .kicker.ds::before{transform:none}
   <div class="s11-fot">fot. Państwowa Straż Pożarna · ćwiczenia „Bazoły 2026” · gov.pl/web/kgpsp</div>
   <div class="hdr" style="width:700px"><div class="kicker ds" data-anim="up">Odwołanie</div><h2 class="h2 kt" style="margin-top:14px;--d:.12s"><span class="kw"><span style="--i:0">Gdy</span></span> <span class="kw"><span style="--i:1">zagrożenie</span></span><br><span class="kw"><span style="--i:2">minie</span></span></h2><p class="lead" data-anim="up" style="margin-top:6px;--d:.22s">odwołanie i historia 48 godzin</p></div>
   <div class="at " data-anim="phone" data-step="1" style="left:1000px;top:290px;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/94-po-odwolaniu.jpg" alt="Karta Brak ostrzeżeń po odwołaniu" loading="eager"></div></div></div>
-  <div class="at " data-anim="phone" data-step="2" style="left:1262px;top:290px;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/96-odwolane-p1-v2.jpg" alt="Odwołany alarm z treścią archiwalną (przykład)" loading="eager"></div></div></div>
-  <div class="at " data-anim="phone" data-step="3" style="left:1524px;top:290px;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/95-historia-v2.jpg" alt="Historia z ostatnich 48 godzin (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="phone" data-step="2" style="left:1262px;top:290px;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/96-odwolane-p1-v3.jpg" alt="Odwołany alarm z treścią archiwalną (przykład)" loading="eager"></div></div></div>
+  <div class="at " data-anim="phone" data-step="3" style="left:1524px;top:290px;"><div class="tel " style="--w:206px;"><div class="scr"><img src="img/app/95-historia-v3.jpg" alt="Historia z ostatnich 48 godzin (przykład)" loading="eager"></div></div></div>
   <div class="cap" data-anim="up" data-step="1" style="left:975px;top:800px;width:276px"><b>Brak ostrzeżeń</b>karta znów zielona</div>
   <div class="cap" data-anim="up" data-step="2" style="left:1237px;top:800px;width:276px"><b>Odwołane</b>treść archiwalna</div>
   <div class="cap" data-anim="up" data-step="3" style="left:1499px;top:800px;width:276px"><b>Historia</b>ostatnie 48 godzin</div>
@@ -1142,7 +1186,19 @@ body.overview .kicker.ds::before{transform:none}
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Pobierz</span></div>
   <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA</span><span class="pageno" style="color:#fff"></span></div>
 </section>
-<!-- ================= SLAJD 19 — Dziękujemy za wsparcie (podziękowania) ================= -->
+<!-- ================= SLAJD 19 — Plan na 2027 ================= -->
+<section class="slide dark p27p" data-title="Plan na 2027" data-auto="1.4,2.8,4.2,5.8">
+  <div class="p27-yr" data-anim="fade" style="--d:.2s" aria-hidden="true">2027</div>
+  <div class="hdr" style="width:1100px"><div class="kicker ds" data-anim="up" style="color:var(--red)">Co dalej · 2027</div><h2 class="h2 kt" style="margin-top:14px;--d:.12s"><span class="kw"><span style="--i:0">Plan</span></span> <span class="kw"><span style="--i:1">na</span></span> <span class="kw"><span style="--i:2">2027</span></span></h2><p class="lead" data-anim="up" style="margin-top:6px;--d:.22s">ALARM.SOIA to wstęp do cyfryzacji ochrony ludności i Państwowej Straży Pożarnej</p></div>
+  <svg class="p27-tl" viewBox="0 0 1920 1080" aria-hidden="true"><path class="base" d="M120 470H1800"/><g class="nd st" data-anim="fade" style="--d:.5s"><circle class="dot" cx="320" cy="470" r="11"/></g><g data-anim="fade" data-step="1"><path class="ln" pathLength="100" d="M320 470H746"/><path class="pl" pathLength="100" d="M320 470H746"/></g><g class="nd" data-anim="fade" data-step="1"><circle class="ring" cx="746" cy="470" r="13"/><circle class="dot" cx="746" cy="470" r="11"/></g><g data-anim="fade" data-step="2"><path class="ln" pathLength="100" d="M746 470H1172"/><path class="pl" pathLength="100" d="M746 470H1172"/></g><g class="nd" data-anim="fade" data-step="2"><circle class="ring" cx="1172" cy="470" r="13"/><circle class="dot" cx="1172" cy="470" r="11"/></g><g data-anim="fade" data-step="3"><path class="ln" pathLength="100" d="M1172 470H1598"/><path class="pl" pathLength="100" d="M1172 470H1598"/></g><g class="nd" data-anim="fade" data-step="3"><circle class="ring" cx="1598" cy="470" r="13"/><circle class="dot" cx="1598" cy="470" r="11"/></g><g data-anim="fade" data-step="4"><path class="dal" d="M1612 470H1800"/></g></svg>
+  <div class="p27-dt st" data-anim="fade" style="left:120px;--d:.4s">XII 2026 · start</div><div class="p27-dt" data-anim="fade" data-step="1" style="left:546px">Styczeń 2027</div><div class="p27-dt" data-anim="fade" data-step="2" style="left:972px">Luty 2027</div><div class="p27-dt" data-anim="fade" data-step="3" style="left:1398px">I kwartał 2027</div>
+  <div class="p27-c st" data-anim="up" style="left:120px;--d:.5s"><i><img src="img/ikona-256.png" alt=""></i><b>ALARM.SOIA</b><span>portal alarm.gov.pl i aplikacja</span></div><div class="p27-c" data-anim="up" data-step="1" style="left:546px;--d:.35s"><i><svg class="ic"><use href="#i-siren"/></svg></i><b>Syreny cyfrowe</b><span>początek podłączania do systemu</span></div><div class="p27-c" data-anim="up" data-step="2" style="left:972px;--d:.35s"><i><svg class="ic"><use href="#i-server"/></svg></i><b>Systemy ochrony ludności</b><span>uruchomienie systemów teleinformatycznych</span></div><div class="p27-c" data-anim="up" data-step="3" style="left:1398px;--d:.35s"><i><svg class="ic"><use href="#i-broadcast"/></svg></i><b>Integracja z RCB</b><span>ALERT RCB i RSO</span></div>
+  <div class="p27-fl" data-anim="fade" data-step="4">Finansowanie cyfryzacji od 2027 r.</div>
+  <div class="p27-f" data-anim="up" data-step="4" style="left:120px;--d:0.00s"><i><svg class="ic"><use href="#i-file"/></svg></i><div><b>Ustawa modernizacyjna</b><span>Program modernizacji 2026–2029</span></div></div><div class="p27-f" data-anim="up" data-step="4" style="left:546px;--d:0.12s"><i><svg class="ic"><use href="#i-shield"/></svg></i><div><b>Ustawa o ochronie ludności</b><span>i obronie cywilnej</span></div></div><div class="p27-f" data-anim="up" data-step="4" style="left:972px;--d:0.24s"><i><svg class="eu" viewBox="0 0 100 100" aria-hidden="true"><g fill="#fff"><polygon points="83.0,41.5 85.1,47.1 91.1,47.4 86.4,51.1 88.0,56.9 83.0,53.6 78.0,56.9 79.6,51.1 74.9,47.4 80.9,47.1"/><polygon points="78.6,58.0 80.7,63.6 86.7,63.9 82.0,67.6 83.6,73.4 78.6,70.1 73.6,73.4 75.2,67.6 70.5,63.9 76.5,63.6"/><polygon points="66.5,70.1 68.6,75.7 74.6,76.0 69.9,79.7 71.5,85.5 66.5,82.1 61.5,85.5 63.1,79.7 58.4,76.0 64.4,75.7"/><polygon points="50.0,74.5 52.1,80.1 58.1,80.4 53.4,84.1 55.0,89.9 50.0,86.6 45.0,89.9 46.6,84.1 41.9,80.4 47.9,80.1"/><polygon points="33.5,70.1 35.6,75.7 41.6,76.0 36.9,79.7 38.5,85.5 33.5,82.1 28.5,85.5 30.1,79.7 25.4,76.0 31.4,75.7"/><polygon points="21.4,58.0 23.5,63.6 29.5,63.9 24.8,67.6 26.4,73.4 21.4,70.1 16.4,73.4 18.0,67.6 13.3,63.9 19.3,63.6"/><polygon points="17.0,41.5 19.1,47.1 25.1,47.4 20.4,51.1 22.0,56.9 17.0,53.6 12.0,56.9 13.6,51.1 8.9,47.4 14.9,47.1"/><polygon points="21.4,25.0 23.5,30.6 29.5,30.9 24.8,34.6 26.4,40.4 21.4,37.1 16.4,40.4 18.0,34.6 13.3,30.9 19.3,30.6"/><polygon points="33.5,12.9 35.6,18.5 41.6,18.8 36.9,22.5 38.5,28.3 33.5,25.0 28.5,28.3 30.1,22.5 25.4,18.8 31.4,18.5"/><polygon points="50.0,8.5 52.1,14.1 58.1,14.4 53.4,18.1 55.0,23.9 50.0,20.6 45.0,23.9 46.6,18.1 41.9,14.4 47.9,14.1"/><polygon points="66.5,12.9 68.6,18.5 74.6,18.8 69.9,22.5 71.5,28.3 66.5,25.0 61.5,28.3 63.1,22.5 58.4,18.8 64.4,18.5"/><polygon points="78.6,25.0 80.7,30.6 86.7,30.9 82.0,34.6 83.6,40.4 78.6,37.1 73.6,40.4 75.2,34.6 70.5,30.9 76.5,30.6"/></g></svg></i><div><b>Unia Europejska</b><span>środki zagraniczne</span></div></div><div class="p27-f" data-anim="up" data-step="4" style="left:1398px;--d:0.36s"><i class="w"><img src="img/partnerzy/norway-grants.svg" alt=""></i><div><b>Norway Grants</b><span>fundusze norweskie</span></div></div>
+  <div class="side-tab" data-anim="down" style="--d:.2s"><span>Plan 2027</span></div>
+  <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA · plan KG PSP na 2027 r.</span><span class="pageno"></span></div>
+</section>
+<!-- ================= SLAJD 20 — Dziękujemy za wsparcie (podziękowania) ================= -->
 <section class="slide" data-title="Dziękujemy za wsparcie" data-auto="1.0,1.5,2.0,2.5,3.0,3.5,4.0">
   <div class="hdr" style="width:1500px"><div class="kicker ds" data-anim="up">Podziękowania</div><h2 class="h2 kt" style="margin-top:14px;--d:.12s"><span class="kw"><span style="--i:0">Dziękujemy</span></span> <span class="kw"><span style="--i:1">za</span></span> <span class="kw"><span style="--i:2">wsparcie</span></span></h2><p class="lead" data-anim="up" style="margin-top:6px;--d:.22s">instytucje, które wspierały realizację projektu ALARM.SOIA</p></div>
   <div class="s19-g" aria-label="Instytucje wspierające projekt">
@@ -1157,7 +1213,7 @@ body.overview .kicker.ds::before{transform:none}
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Podziękowania</span></div>
   <div class="footer"><span>Komenda Główna Państwowej Straży Pożarnej · ALARM.SOIA</span><span class="pageno"></span></div>
 </section>
-<!-- ================= SLAJD 20 — Zainstaluj, wskaż, sprawdź (zamknięcie) ================= -->
+<!-- ================= SLAJD 21 — Zainstaluj, wskaż, sprawdź (zamknięcie) ================= -->
 <section class="slide red" data-title="Zainstaluj, wskaż, sprawdź" data-auto="2.4">
   <div class="waves out" style="left:1505px;top:540px"><i></i><i></i><i></i><i></i></div>
   <div class="s16-l">
@@ -1458,7 +1514,7 @@ body.overview .kicker.ds::before{transform:none}
     const step = () => {
       if (id !== run) return;
       if (i >= lines.length) { mark(lines.length); setCls('tts-on', false); return; }
-      mark(i); const txt = lines[i].textContent; i++;
+      mark(i); const txt = lines[i].dataset.say || lines[i].textContent; i++;
       const later = () => { if (id === run) timer = setTimeout(step, 280); };
       if (muted || !ss || !voice) { timer = setTimeout(() => id === run && step(), 600 + txt.length * 60); return; }
       const u = new SpeechSynthesisUtterance(txt); u.lang = 'pl-PL'; u.voice = voice; u.rate = 0.95;
