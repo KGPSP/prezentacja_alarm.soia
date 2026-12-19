@@ -385,6 +385,11 @@ body.overview .blackout{display:none}
 .s6-st.p1{background:var(--red);color:#fff;box-shadow:0 -10px 40px rgba(227,6,19,.35)}
 .s6-st.p1 .df{background:#fff;color:var(--red)}
 .s6-base{position:absolute;left:120px;width:1280px;top:920px;height:4px;background:var(--ink)}
+.s6-br{position:absolute;top:932px;text-align:center}
+.s6-br i{display:block;height:14px;border:3px solid #A0A0A0;border-top:0;border-radius:0 0 6px 6px}
+.s6-br span{display:inline-flex;align-items:center;gap:10px;margin-top:8px;font-size:23px;font-weight:700;color:#4A4A4A}
+.s6-br .ic{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s6-br.on i{border-color:var(--red)}.s6-br.on span{color:var(--red)}
 .s6-ar{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;overflow:visible}
 .s6-ar path{fill:none;stroke:var(--ink);stroke-width:3}
 .s6-ar text{font:700 19px var(--font);fill:var(--ink);letter-spacing:2px;text-transform:uppercase}
@@ -612,7 +617,7 @@ body.overview .kicker.ds::before{transform:none}
     <symbol id="i-radio" viewBox="0 0 24 24"><rect x="6" y="7" width="12" height="15" rx="2"/><line x1="15" y1="7" x2="15" y2="1"/><rect x="9" y="10" width="6" height="4" rx="1"/><line x1="9" y1="17" x2="15" y2="17"/><line x1="9" y1="19.5" x2="15" y2="19.5"/></symbol>
     <symbol id="i-truck" viewBox="0 0 24 24"><rect x="1" y="6" width="14" height="11" rx="1"/><path d="M15 9h4l3 4v4h-7z"/><circle cx="6" cy="18.5" r="2"/><circle cx="18" cy="18.5" r="2"/></symbol>
   </defs>
-<symbol id="i-wifi-off" viewBox="0 0 24 24"><line x1="2" y1="2" x2="22" y2="22"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"/><path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"/><path d="M5 13a10 10 0 0 1 5.24-2.76"/><line x1="12" y1="20" x2="12.01" y2="20"/></symbol><symbol id="i-user-x" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol></svg>
+<symbol id="i-wifi-off" viewBox="0 0 24 24"><line x1="2" y1="2" x2="22" y2="22"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"/><path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"/><path d="M5 13a10 10 0 0 1 5.24-2.76"/><line x1="12" y1="20" x2="12.01" y2="20"/></symbol><symbol id="i-user-x" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol><symbol id="i-bell-off" viewBox="0 0 24 24"><path d="M8.7 3A6 6 0 0 1 18 8a21.3 21.3 0 0 0 .6 5"/><path d="M17 17H3s3-2 3-9a4.67 4.67 0 0 1 .3-1.7"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/><path d="m2 2 20 20"/></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol></svg>
 
 <!-- ================= SLAJD 1 — Ostrzeżenia dla Twojej okolicy (okładka) ================= -->
 <section class="slide dark" data-title="Ostrzeżenia dla Twojej okolicy">
@@ -705,6 +710,8 @@ body.overview .kicker.ds::before{transform:none}
   <div class="s6-st p2" data-anim="up" data-step="3" style="left:770px;height:430px"><div class="c"><svg viewBox="0 0 24 24"><path d="M12 2.5 23 21.5H1z" fill="#fff"/><path d="M12 9.5v5.5M12 17.6v.4" stroke="#8B0A10" stroke-width="2.4" stroke-linecap="round"/></svg><b>P2</b></div><div class="nm">Pilne ostrzeżenie</div><div class="ac">Przygotuj się</div><div class="sg">wibracja i powiadomienie „Pilne”</div></div>
   <div class="s6-st p1" data-anim="up" data-step="4" style="left:1095px;height:510px"><div class="c"><svg viewBox="0 0 24 24"><path d="M12 2.5 23 21.5H1z" fill="#fff"/><path d="M12 9.5v5.5M12 17.6v.4" stroke="#E30613" stroke-width="2.4" stroke-linecap="round"/></svg><b>P1</b></div><div class="nm">Alarm</div><div class="ac">Działaj natychmiast</div><div class="sg">syrena na pełnej głośności, wibracje i latarka do „Zatrzymaj sygnał”</div></div>
   <div class="s6-base" data-anim="wipe" style="--d:.3s"></div>
+  <div class="s6-br" data-anim="up" data-step="3" style="left:120px;width:955px"><i></i><span><svg class="ic"><use href="#i-bell-off"/></svg>P2–P4: można wyciszyć</span></div>
+  <div class="s6-br on" data-anim="up" data-step="4" style="left:1095px;width:305px"><i></i><span><svg class="ic"><use href="#i-bell"/></svg>P1: zawsze włączony</span></div>
   <div class="at " data-anim="right" style="left:1530px;top:380px;--d:0.5s;"><div class="tel " style="--w:214px;"><div class="scr"><img src="img/app/86-wszystkie-lista.jpg" alt="Lista ostrzeżeń ułożona od P1 do P4 (przykład)" loading="eager"></div></div></div>
   <div class="cap" data-anim="fade" style="left:1490px;top:900px;width:315px;--d:.7s"><b>Lista w aplikacji</b>od najpilniejszego</div>
   <div class="side-tab" data-anim="down" style="--d:.2s"><span>Skala P1–P4</span></div>
